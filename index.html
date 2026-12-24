@@ -4,193 +4,348 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yasin Mumtaz Hospital | Mian Channu</title>
-<meta name="description" content="Yasin Mumtaz Hospital, Faisal Town, Khanewal Road, Mian Channu. 24/7 emergency, OPD, general surgery, ultrasound, ECG, laboratory and pharmacy.">
+<meta name="description" content="Yasin Mumtaz Hospital, Faisal Town, Khanewal Road, Mian Channu. 24/7 emergency, heart care, general medicine, general surgery, ultrasound, ECG, laboratory and pharmacy.">
+<meta name="theme-color" content="#2c3a44">
+<link rel="icon" href="img/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#2c3a44; --navy-2:#3e4c56; --teal:#5b7d8b; --teal-2:#4a6976; --mint:#e8eff2;
-  --red:#c62b3f; --ink:#1d2939; --muted:#5b6b7f; --line:#e4e9f0; --bg:#f7f9fc; --white:#fff;
-  --radius:18px; --shadow:0 10px 30px rgba(44,58,68,.10);
+  --ink:#1f2a31; --char:#2c3a44; --char-2:#3e4c56; --slate:#5b7d8b; --slate-2:#4a6976;
+  --mist:#eef3f5; --mist-2:#dfe8ec; --red:#c62b3f; --red-2:#a8202f; --gold:#f2c14e;
+  --muted:#62737e; --line:#e3eaee; --white:#fff;
+  --r:20px; --sh:0 1px 2px rgba(31,42,49,.04),0 12px 32px rgba(31,42,49,.08);
+  --sh-lg:0 24px 60px rgba(31,42,49,.16);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-img,svg{display:block}
-.container{width:min(1180px,92%);margin:auto}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s;border:2px solid transparent;cursor:pointer}
-.btn-primary{background:var(--teal);color:#fff}
-.btn-primary:hover{background:var(--teal-2);transform:translateY(-2px)}
-.btn-outline{border-color:rgba(255,255,255,.5);color:#fff}
-.btn-outline:hover{background:rgba(255,255,255,.1)}
-.btn-red{background:var(--red);color:#fff}
-.tag{display:inline-block;background:var(--mint);color:var(--teal-2);font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px;margin-bottom:.9rem}
-h1,h2,h3{color:var(--navy);line-height:1.2}
-h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:.8rem}
-.section{padding:90px 0}
-.section-head{text-align:center;max-width:640px;margin:0 auto 50px}
-.section-head p{color:var(--muted)}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl}
+h1,h2,h3,h4{color:var(--char);line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:800}
+.lead{color:var(--muted);font-size:1.08rem;max-width:620px}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;color:var(--slate-2);font-weight:700;font-size:.9rem;margin-bottom:.9rem}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--red);border-radius:2px}
+.sec{padding:clamp(70px,9vw,110px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:48px}
+.sec-head.center{flex-direction:column;align-items:center;text-align:center}
+.sec-head.center .lead{margin-inline:auto}
+svg.i{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* Top bar */
-.topbar{background:var(--navy);color:#cfe0f5;font-size:.85rem}
-.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
-.topbar span{display:inline-flex;align-items:center;gap:.4rem}
-.topbar .emg{color:#fff;font-weight:600}
-.topbar .emg b{color:#ff9aa6}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;height:50px;padding:0 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .2s,background .2s,box-shadow .2s,color .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(198,43,63,.28)}
+.btn-red:hover{background:var(--red-2)}
+.btn-dark{background:var(--char);color:#fff}
+.btn-dark:hover{background:var(--ink)}
+.btn-ghost{background:#fff;color:var(--char);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--slate)}
+.btn-glass{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
 
-/* Nav */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:74px}
-.logo{display:flex;align-items:center;gap:.7rem;font-weight:800;color:var(--navy)}
-.logo-mark{width:48px;height:48px;border-radius:12px;background:#fff;display:grid;place-items:center;padding:3px}
-.logo-mark img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.04)}
-.logo small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;line-height:1}
-.nav-links{display:flex;gap:1.8rem;list-style:none;font-weight:500;font-size:.95rem}
-.nav-links a:hover{color:var(--teal)}
-.menu-btn{display:none;background:none;border:0;cursor:pointer}
+/* ---------- Top strip ---------- */
+.strip{background:var(--ink);color:#c5d2d9;font-size:.84rem}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;height:40px}
+.strip span,.strip a{display:inline-flex;align-items:center;gap:.45rem}
+.strip svg.i{width:15px;height:15px}
+.strip .hot{color:#fff;font-weight:700}
+.strip .hot b{color:#ff8f9d}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+.strip .hide-sm{display:inline-flex}
 
-/* Hero */
-.hero{position:relative;background:radial-gradient(circle at 80% 20%,#5b7d8b 0,transparent 50%),linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 60%,#4a6976 100%);color:#fff;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
-.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding:90px 0 110px}
-.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1.2rem}
-.hero h1 span{color:#b9d3dc}
-.hero p{color:#c7d6ea;font-size:1.1rem;max-width:540px;margin-bottom:2rem}
-.hero .tag{background:rgba(185,211,220,.15);color:#b9d3dc}
-.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
-.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:24px;padding:2rem;backdrop-filter:blur(8px)}
-.hero-card h3{color:#fff;margin-bottom:1.2rem;font-size:1.15rem}
-.hero-card ul{list-style:none;display:grid;gap:.9rem}
-.hero-card li{display:flex;gap:.8rem;align-items:flex-start;color:#dbe6f4;font-size:.95rem}
-.hero-card li .ic{flex:none;width:36px;height:36px;border-radius:10px;background:rgba(185,211,220,.18);display:grid;place-items:center;color:#b9d3dc}
-.hero-card li b{color:#fff;display:block}
-.pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 0 rgba(61,220,151,.7);animation:pulse 1.8s infinite;margin-right:.4rem}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+/* ---------- Header / Nav ---------- */
+.hdr{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s}
+.hdr.scrolled{box-shadow:0 8px 30px rgba(31,42,49,.08);border-color:var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:2rem;height:84px;transition:height .3s}
+.hdr.scrolled .wrap{height:70px}
+.brand{display:flex;align-items:center;gap:.75rem;flex:none}
+.brand img{width:46px;height:46px;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.04)}
+.brand b{display:block;font-size:1.05rem;color:var(--char);line-height:1.1;font-weight:800;letter-spacing:-.01em}
+.brand small{display:block;color:var(--muted);font-size:.78rem;font-weight:500}
+.menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin-left:auto}
+.menu > li{position:relative}
+.menu > li > a,.menu > li > button{display:flex;align-items:center;gap:.3rem;padding:.6rem .9rem;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--char-2);transition:background .2s,color .2s}
+.menu > li > a:hover,.menu > li > button:hover,.menu > li.open > button{background:var(--mist);color:var(--char)}
+.menu > li > a.active{color:var(--red)}
+.menu .chev{width:16px;height:16px;transition:transform .2s}
+.menu > li.open .chev{transform:rotate(180deg)}
+.dd{position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,8px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh-lg);padding:.7rem;min-width:300px;opacity:0;visibility:hidden;transition:.2s}
+.dd::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.menu > li.open .dd,.menu > li:hover .dd{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dd a{display:flex;gap:.8rem;align-items:center;padding:.65rem .75rem;border-radius:12px;transition:background .15s}
+.dd a:hover{background:var(--mist)}
+.dd .ic{width:38px;height:38px;border-radius:10px;background:var(--mist);color:var(--slate-2);display:grid;place-items:center;flex:none}
+.dd a:hover .ic{background:#fff}
+.dd .ic svg.i{width:19px;height:19px}
+.dd .ic.red{background:#fbe7ea;color:var(--red)}
+.dd b{display:block;font-size:.92rem;color:var(--char)}
+.dd small{display:block;font-size:.8rem;color:var(--muted);line-height:1.35}
+.dd .ph{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none}
+.dd.wide{min-width:540px;display:grid;grid-template-columns:1fr 1fr;gap:.2rem}
+.nav-cta{display:flex;align-items:center;gap:.8rem;flex:none}
+.call-pill{display:flex;align-items:center;gap:.6rem;padding-right:.4rem}
+.call-pill .ic{width:42px;height:42px;border-radius:50%;background:#fbe7ea;color:var(--red);display:grid;place-items:center}
+.call-pill small{display:block;font-size:.72rem;color:var(--muted);line-height:1.1}
+.call-pill b{font-size:.95rem;color:var(--char)}
+.burger{display:none;width:46px;height:46px;border-radius:12px;background:var(--mist);place-items:center;margin-left:auto}
+.burger svg.i{width:24px;height:24px}
 
-/* Stats */
-.stats{margin-top:-55px;position:relative;z-index:2}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-.stat{padding:1.8rem;text-align:center;border-right:1px solid var(--line)}
-.stat:last-child{border:0}
-.stat b{display:block;font-size:1.9rem;color:var(--navy);font-weight:800}
-.stat span{color:var(--muted);font-size:.9rem}
+/* Mobile drawer */
+.scrim{position:fixed;inset:0;background:rgba(20,28,33,.5);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:.3s;z-index:90}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(380px,88vw);background:#fff;z-index:100;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:var(--sh-lg)}
+body.nav-open .scrim{opacity:1;visibility:visible}
+body.nav-open .drawer{transform:none}
+body.nav-open{overflow:hidden}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.drawer-top button{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center}
+.drawer nav{flex:1;overflow-y:auto;padding:.8rem 1.2rem}
+.drawer nav > a,.acc > button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:1rem .2rem;font-weight:700;font-size:1.05rem;color:var(--char);border-bottom:1px solid var(--line)}
+.acc .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.acc.open .panel{grid-template-rows:1fr}
+.acc .panel > div{overflow:hidden}
+.acc .panel a{display:block;padding:.65rem .8rem;color:var(--muted);font-weight:500;border-radius:10px}
+.acc .panel a:hover{background:var(--mist);color:var(--char)}
+.acc.open .chev{transform:rotate(180deg)}
+.acc .chev{transition:transform .2s}
+.drawer-foot{padding:1.2rem;display:grid;gap:.6rem;border-top:1px solid var(--line)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:var(--char);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(900px 500px at 85% 10%,rgba(91,125,139,.55),transparent 60%),
+  radial-gradient(600px 400px at 0% 100%,rgba(198,43,63,.18),transparent 60%),
+  linear-gradient(160deg,#2c3a44 0%,#26323a 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center;padding:80px 0 150px}
+.hero .badge{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:.4rem 1rem .4rem .45rem;font-size:.85rem;color:#dbe5ea;margin-bottom:1.4rem}
+.hero .badge span{background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:.15rem .6rem;font-size:.75rem}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800;line-height:1.05;letter-spacing:-.035em;margin-bottom:.6rem}
+.hero h1 em{font-style:normal;color:#b9d3dc}
+.hero .ur{font-size:clamp(1.3rem,2.4vw,1.7rem);color:#9fb8c2;line-height:2.1;margin-bottom:1rem;text-align:left}
+.hero p.sub{color:#c3d0d6;font-size:1.1rem;max-width:540px;margin-bottom:2rem}
+.hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.trust{display:flex;gap:2.2rem;flex-wrap:wrap}
+.trust div b{display:block;font-size:1.7rem;font-weight:800;color:#fff;line-height:1.1}
+.trust div small{color:#9fb3bc;font-size:.85rem}
+.hero-art{position:relative;min-height:480px}
+.hero-art .panel{position:absolute;inset:0 0 0 8%;border-radius:32px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;overflow:hidden}
+.hero-art .panel::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(185,211,220,.35),transparent 65%)}
+.hero-art .mark{position:relative;width:min(240px,55%);background:#fff;border-radius:36px;padding:28px;box-shadow:var(--sh-lg)}
+.hero-art .mark img{mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.04)}
+.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:18px;padding:.85rem 1rem;box-shadow:var(--sh-lg);display:flex;align-items:center;gap:.8rem;animation:bob 6s ease-in-out infinite}
+.float-card img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.float-card b{display:block;font-size:.92rem;color:var(--char);line-height:1.25}
+.float-card small{display:block;color:var(--muted);font-size:.78rem}
+.float-card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.fc1{top:6%;left:0}
+.fc2{bottom:12%;left:-2%;animation-delay:-2s}
+.fc3{top:40%;right:-3%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* Quick actions */
+.quick{position:relative;z-index:5;margin-top:-80px}
+.quick .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:24px;box-shadow:var(--sh-lg);overflow:hidden}
+.quick a{display:flex;gap:1rem;align-items:center;padding:1.6rem 1.5rem;border-right:1px solid var(--line);transition:background .2s}
+.quick a:last-child{border:0}
+.quick a:hover{background:var(--mist)}
+.quick .ic{width:52px;height:52px;border-radius:16px;background:var(--mist);color:var(--slate-2);display:grid;place-items:center;flex:none;transition:.2s}
+.quick a:hover .ic{background:var(--char);color:#fff}
+.quick a.em .ic{background:var(--red);color:#fff}
+.quick b{display:block;color:var(--char);font-size:1rem}
+.quick small{color:var(--muted);font-size:.85rem;line-height:1.35;display:block}
 
 /* About */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.about-visual{position:relative;aspect-ratio:1/1;border-radius:28px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
-.about-visual .about-logo{width:78%;height:auto;margin-bottom:60px;mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.04)}
-.about-badge{position:absolute;bottom:24px;left:24px;background:#fff;border-radius:16px;padding:1rem 1.2rem;box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center}
-.about-badge b{color:var(--navy);display:block}
-.about-badge small{color:var(--muted)}
+.about .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2.5rem,6vw,5rem);align-items:center}
+.about-art{position:relative}
+.about-art .logo-box{background:var(--mist);border-radius:32px;aspect-ratio:1/1;display:grid;place-items:center;padding:12%}
+.about-art .logo-box img{mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.04)}
+.md-card{position:absolute;right:-24px;bottom:-28px;background:#fff;border-radius:20px;box-shadow:var(--sh-lg);padding:1rem 1.2rem;display:flex;gap:.9rem;align-items:center;max-width:320px}
+.md-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--mist)}
+.md-card small{color:var(--red);font-weight:700;font-size:.75rem;display:block}
+.md-card b{display:block;color:var(--char);line-height:1.25}
+.md-card span{color:var(--muted);font-size:.82rem}
 .about p{color:var(--muted);margin-bottom:1rem}
-.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.5rem 0 2rem}
-.checks li{display:flex;gap:.6rem;align-items:center;font-weight:500}
-.checks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.about p b{color:var(--char)}
+.ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.5rem;margin:1.8rem 0 2.2rem}
+.ticks li{display:flex;gap:.7rem;align-items:center;font-weight:600;color:var(--char)}
+.ticks li span{width:28px;height:28px;border-radius:50%;background:var(--mist);color:var(--slate-2);display:grid;place-items:center;flex:none}
+.ticks svg.i{width:15px;height:15px;stroke-width:3}
 
 /* Services */
-.services{background:var(--bg)}
-.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
-.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;transition:.25s}
-.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
-.svc .ic{width:56px;height:56px;border-radius:14px;background:var(--mint);color:var(--teal-2);display:grid;place-items:center;margin-bottom:1.2rem}
-.svc.emg .ic{background:#fbe7ea;color:var(--red)}
-.svc h3{font-size:1.15rem;margin-bottom:.5rem}
+.services{background:var(--mist)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.svc{position:relative;background:#fff;border-radius:var(--r);padding:2rem 1.8rem;border:1px solid transparent;transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:var(--mist-2)}
+.svc .ic{width:58px;height:58px;border-radius:18px;background:var(--mist);color:var(--slate-2);display:grid;place-items:center;margin-bottom:1.3rem;transition:.25s}
+.svc .ic svg.i{width:26px;height:26px}
+.svc:hover .ic{background:var(--char);color:#fff}
+.svc.em .ic{background:#fbe7ea;color:var(--red)}
+.svc.em:hover .ic{background:var(--red);color:#fff}
+.svc h3{font-size:1.15rem;margin-bottom:.45rem}
 .svc p{color:var(--muted);font-size:.93rem}
+.svc .tag{position:absolute;top:1.3rem;right:1.3rem;font-size:.72rem;font-weight:700;color:var(--red);background:#fbe7ea;padding:.2rem .6rem;border-radius:999px}
 
 /* Doctors */
-.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,380px));justify-content:center;gap:1.6rem}
-.doc{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff;transition:.25s;display:flex;flex-direction:column}
-.doc:hover{box-shadow:var(--shadow)}
-.doc-top{background:linear-gradient(135deg,var(--navy),var(--teal-2));padding:2rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:1rem;align-items:center;text-align:center;color:#fff;min-height:320px}
-.doc-top .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin-top:.6rem}
-.avatar{flex:none;width:128px;height:128px;box-shadow:0 8px 24px rgba(0,0,0,.25);border-radius:50%;background:rgba(255,255,255,.15);border:3px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:1.6rem;font-weight:800;overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover;object-position:center 20%;background:#fff}
-.doc-top h3{color:#fff;font-size:1.2rem}
-.doc-top .spec{color:#b9d3dc;font-weight:600;font-size:.9rem}
-.doc-top .role{display:inline-block;font-size:.75rem;font-weight:700;background:#f4c542;color:#3d2e00;padding:.2rem .6rem;border-radius:999px;margin:0}
-.doc-top .verified{display:inline-flex;align-items:center;gap:.3rem;font-size:.75rem;background:rgba(61,220,151,.18);color:#7ff0bf;padding:.2rem .6rem;border-radius:999px;margin:0}
-.doc-body{padding:1.6rem;flex:1;display:flex;flex-direction:column;gap:1rem}
-.doc-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
-.doc-meta div{background:var(--bg);border-radius:12px;padding:.7rem .4rem}
-.doc-meta b{display:block;color:var(--navy);font-size:1rem}
-.doc-meta small{color:var(--muted);font-size:.75rem}
-.doc-body .quals{font-size:.9rem;color:var(--muted)}
-.doc-body .quals b{color:var(--ink)}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),400px));justify-content:center;gap:1.8rem}
+.doc{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.doc:hover{box-shadow:var(--sh-lg);transform:translateY(-4px)}
+.doc-top{position:relative;padding:2.2rem 1.6rem 1.6rem;text-align:center;background:linear-gradient(180deg,var(--mist) 0%,#fff 100%);display:flex;flex-direction:column;align-items:center;gap:.25rem;min-height:300px}
+.doc-top .role{position:absolute;top:1.1rem;left:1.1rem;background:var(--char);color:#fff;font-size:.72rem;font-weight:700;padding:.3rem .7rem;border-radius:999px}
+.avatar{width:136px;height:136px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--slate),var(--red));margin-bottom:1rem;flex:none}
+.avatar img,.avatar span{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #fff;background:var(--mist);display:grid;place-items:center;font-size:2rem;font-weight:800;color:var(--slate-2)}
+.doc-top h3{font-size:1.3rem}
+.doc-top .spec{color:var(--slate-2);font-weight:600;font-size:.95rem}
+.doc-top .ver{display:inline-flex;align-items:center;gap:.3rem;margin-top:.6rem;font-size:.78rem;font-weight:600;color:#17845a;background:#e3f6ee;padding:.25rem .7rem;border-radius:999px}
+.doc-top .ver svg.i{width:14px;height:14px;stroke-width:3}
+.doc-body{padding:0 1.6rem 1.6rem;display:flex;flex-direction:column;gap:1.1rem;flex:1}
+.doc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:16px}
+.doc-stats div{padding:.8rem .3rem;text-align:center;border-right:1px solid var(--line)}
+.doc-stats div:last-child{border:0}
+.doc-stats b{display:block;color:var(--char);font-size:1.05rem}
+.doc-stats small{color:var(--muted);font-size:.75rem}
+.quals{font-size:.9rem;color:var(--muted)}
+.quals b{color:var(--char)}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chips span{font-size:.78rem;background:var(--mint);color:var(--teal-2);padding:.25rem .65rem;border-radius:999px;font-weight:500}
-.sched{font-size:.88rem;border-top:1px dashed var(--line);padding-top:.9rem}
-.sched div{display:flex;justify-content:space-between;padding:.2rem 0}
+.chips span{font-size:.78rem;background:var(--mist);color:var(--char-2);padding:.3rem .7rem;border-radius:999px;font-weight:500}
+.sched{background:var(--mist);border-radius:14px;padding:.8rem 1rem;font-size:.88rem}
+.sched div{display:flex;justify-content:space-between;gap:1rem;padding:.2rem 0}
 .sched span:first-child{color:var(--muted)}
-.sched span:last-child{font-weight:600}
-.doc-body .btn{justify-content:center;margin-top:auto}
-.doc-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}
+.sched span:last-child{font-weight:700;color:var(--char)}
+.doc-body .btn{margin-top:auto;width:100%}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;counter-reset:s}
+.step{position:relative;padding:1.8rem 1.5rem;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:1.4rem;right:1.5rem;font-size:2.6rem;font-weight:800;color:var(--mist-2);line-height:1}
+.step .ic{width:50px;height:50px;border-radius:14px;background:var(--char);color:#fff;display:grid;place-items:center;margin-bottom:1.1rem}
+.step h3{font-size:1.08rem;margin-bottom:.35rem}
+.step p{color:var(--muted);font-size:.92rem}
 
 /* Conditions */
-.cond{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff}
+.cond{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.cond::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 100% 0%,rgba(91,125,139,.45),transparent 60%)}
+.cond .wrap{position:relative}
 .cond h2{color:#fff}
-.cond .section-head p{color:#c7d6ea}
-.cond .tag{background:rgba(185,211,220,.15);color:#b9d3dc}
-.cond-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
-.cond-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:1.1rem 1.2rem;display:flex;gap:.8rem;align-items:center;font-weight:500}
-.cond-item::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#b9d3dc}
+.cond .lead{color:#b9c8cf}
+.cond .eyebrow{color:#b9d3dc}
+.cond-cols{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.cond-col{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:2rem}
+.cond-col h3{color:#fff;font-size:1.2rem;display:flex;align-items:center;gap:.7rem;margin-bottom:1.3rem}
+.cond-col h3 span{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#b9d3dc}
+.cond-col ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.cond-col li{display:flex;align-items:center;gap:.6rem;color:#dde6ea;font-weight:500;font-size:.95rem}
+.cond-col li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
 
-/* Appointment + contact */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;box-shadow:var(--shadow)}
-.form-card h3{font-size:1.4rem;margin-bottom:.4rem}
-.form-card > p{color:var(--muted);margin-bottom:1.5rem;font-size:.93rem}
-.field{margin-bottom:1rem}
-.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem}
-.field input,.field select,.field textarea{width:100%;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--bg)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--teal);border-color:transparent;background:#fff}
+/* FAQ */
+.faq .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;font-weight:700;color:var(--char);font-size:1.05rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:32px;height:32px;border-radius:50%;background:var(--mist);display:grid;place-items:center;flex:none;transition:transform .25s}
+.faq details[open] .pm{transform:rotate(45deg);background:var(--char);color:#fff}
+.faq details p{color:var(--muted);padding:0 0 1.3rem;max-width:620px}
+
+/* Contact */
+.contact{background:var(--mist)}
+.contact .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch}
+.form-card{background:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--sh)}
+.form-card h3{font-size:1.6rem;margin-bottom:.35rem}
+.form-card > p{color:var(--muted);margin-bottom:1.6rem}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.form-card .btn{width:100%;justify-content:center;margin-top:.5rem}
-.info-list{display:grid;gap:1rem;margin-bottom:1.5rem}
-.info{display:flex;gap:1rem;align-items:flex-start;background:var(--bg);border-radius:16px;padding:1.2rem}
-.info .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center}
-.info.red .ic{background:var(--red)}
-.info b{color:var(--navy);display:block}
-.info span{color:var(--muted);font-size:.93rem}
-.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);height:260px}
-.map iframe{width:100%;height:100%;border:0}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--char);margin-bottom:.4rem}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:14px;background:#fbfcfd;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 4px rgba(91,125,139,.15);background:#fff}
+.form-card .btn{width:100%;margin-top:.4rem}
+.form-note{font-size:.82rem;color:var(--muted);text-align:center;margin-top:.8rem}
+.info-col{display:flex;flex-direction:column;gap:1rem}
+.info{display:flex;gap:1rem;align-items:flex-start;background:#fff;border-radius:20px;padding:1.3rem 1.4rem}
+.info .ic{width:50px;height:50px;border-radius:14px;background:var(--mist);color:var(--slate-2);display:grid;place-items:center;flex:none}
+.info.em .ic{background:var(--red);color:#fff}
+.info b{display:block;color:var(--char)}
+.info span,.info a{color:var(--muted);font-size:.95rem}
+.info.em a{color:var(--red);font-weight:800;font-size:1.25rem}
+.hours div{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;color:var(--muted)}
+.hours div b{display:inline;color:var(--char)}
+.map{flex:1;min-height:240px;border-radius:20px;overflow:hidden;background:var(--mist-2)}
+.map iframe{width:100%;height:100%;min-height:240px;border:0;display:block}
 
 /* Footer */
-footer{background:#232f37;color:#b4c2ca;padding:60px 0 24px;font-size:.92rem}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:40px}
-footer h4{color:#fff;margin-bottom:1rem;font-size:1rem}
-footer ul{list-style:none;display:grid;gap:.5rem}
-footer a:hover{color:#b9d3dc}
-footer .logo{color:#fff;margin-bottom:1rem}
-footer .logo small{color:#a9bbd3}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem}
+.ftr{background:var(--ink);color:#a7b6be;padding:80px 0 28px;font-size:.93rem}
+.ftr .top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2.5rem;margin-bottom:50px}
+.ftr .brand-f{display:flex;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.ftr .brand-f .mk{width:52px;height:52px;background:#fff;border-radius:14px;padding:5px}
+.ftr .brand-f .mk img{mix-blend-mode:multiply}
+.ftr .brand-f b{color:#fff;font-size:1.1rem;display:block}
+.ftr .brand-f .ur{color:#a7b6be;font-size:.95rem;line-height:1.9;text-align:left}
+.ftr h4{color:#fff;font-size:1rem;margin-bottom:1.1rem}
+.ftr ul{list-style:none;display:grid;gap:.6rem}
+.ftr a:hover{color:#fff}
+.ftr .em-box{background:rgba(198,43,63,.15);border:1px solid rgba(198,43,63,.35);border-radius:16px;padding:1rem 1.1rem;margin-top:1rem}
+.ftr .em-box small{color:#ff9aa6;font-weight:700;display:block}
+.ftr .em-box a{color:#fff;font-weight:800;font-size:1.2rem}
+.ftr .bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
 
-/* Floating buttons */
-.float{position:fixed;right:20px;bottom:20px;display:grid;gap:.7rem;z-index:60}
-.float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.2);transition:.2s}
-.float a:hover{transform:scale(1.08)}
-.float .wa{background:#25d366}
-.float .call{background:var(--red)}
+/* Floating */
+.fab{position:fixed;right:20px;bottom:20px;display:grid;gap:.7rem;z-index:70}
+.fab a,.fab button{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.2);transition:transform .2s,opacity .3s}
+.fab a:hover,.fab button:hover{transform:scale(1.08)}
+.fab .wa{background:#25d366}
+.fab .call{background:var(--red)}
+.fab .top{background:var(--char);opacity:0;pointer-events:none}
+.fab .top.show{opacity:1;pointer-events:auto}
 
 /* Reveal */
-.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
-.reveal.in{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 
-@media (max-width:900px){
-  .hero .container,.about-grid,.contact-grid{grid-template-columns:1fr}
-  .stats-grid{grid-template-columns:repeat(2,1fr)}
-  .stat:nth-child(2){border-right:0}
-  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .foot-grid{grid-template-columns:1fr 1fr}
-  .nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;padding:1.5rem 4%;gap:1rem;border-bottom:1px solid var(--line)}
-  .nav-links.open{display:flex}
-  .menu-btn{display:block}
-  nav > .btn{display:none}
+/* Responsive */
+@media (max-width:1100px){
+  .menu,.nav-cta .call-pill{display:none}
+  .burger{display:grid}
+  .nav-cta{margin-left:0}
+  .hero .wrap{gap:2.5rem}
 }
-@media (max-width:560px){
-  .checks,.row2,.foot-grid{grid-template-columns:1fr}
-  .section{padding:70px 0}
-  .doc-grid{grid-template-columns:1fr}
+@media (max-width:960px){
+  .hero .wrap,.about .grid,.faq .grid,.contact .grid{grid-template-columns:1fr}
+  .hero .wrap{padding:60px 0 130px}
+  .hero-art{min-height:400px;max-width:520px;width:100%;margin-inline:auto}
+  .quick .grid{grid-template-columns:1fr 1fr}
+  .quick a:nth-child(2){border-right:0}
+  .quick a:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr 1fr}
+  .cond-cols{grid-template-columns:1fr}
+  .ftr .top{grid-template-columns:1fr 1fr}
+  .md-card{right:12px}
+  .faq .grid{gap:1.5rem}
+}
+@media (max-width:640px){
+  .strip .hide-sm{display:none}
+  .strip .wrap{justify-content:center}
+  .nav-cta .btn{display:none}
+  .hdr .wrap{height:70px}
+  .brand img{width:40px;height:40px}
+  .hero-art{min-height:340px}
+  .fc3{right:0}
+  .float-card{padding:.65rem .8rem}
+  .float-card img{width:42px;height:42px}
+  .quick .grid{grid-template-columns:1fr}
+  .quick a{border-right:0;border-bottom:1px solid var(--line)}
+  .steps,.ticks,.row2,.cond-col ul,.ftr .top{grid-template-columns:1fr}
+  .md-card{position:relative;right:auto;bottom:auto;margin:-40px auto 0;max-width:92%}
+  .trust{gap:1.4rem}
+  .hero .ur{font-size:1.1rem;line-height:2.1}
+  .hero .ur span{display:block}
+  .hero .ur .sep{display:none}
 }
 </style>
 </head>
@@ -212,15 +367,16 @@ const HOSPITAL = {
 // photo: put an image path (e.g. "img/dr-saad.jpg") or leave "" to show initials.
 const DOCTORS = [
   {
+    id: "dr-iqbal",
     name: "Dr. Muhammad Iqbal Chaudhry",
+    short: "Dr. Iqbal Chaudhry",
     initials: "MI",
     role: "Medical Director",
     specialty: "General Physician & Heart Specialist",
     quals: "MBBS",
     experience: "25+ Yrs",
     fee: "Rs. 1,000",
-    rating: "MD",
-    ratingLabel: "Hospital Head",
+    stat3: ["MD", "Hospital Head"],
     verified: "PMDC Recognized",
     photo: "img/dr-iqbal.jpg",
     treats: ["Heart Disease", "Chest Pain", "High Blood Pressure", "Diabetes", "Fever & Infections", "ECG Review", "General Medicine"],
@@ -230,13 +386,16 @@ const DOCTORS = [
     ],
   },
   {
+    id: "dr-saad",
     name: "Dr. Muhammad Saad Iqbal",
+    short: "Dr. Saad Iqbal",
     initials: "SI",
+    role: "",
     specialty: "Consultant General Surgeon",
     quals: "MBBS (Lahore Medical & Dental College), FCPS (General Surgery)",
     experience: "6+ Yrs",
     fee: "Rs. 1,000",
-    rating: "5.0 ★",
+    stat3: ["5.0 ★", "Rating"],
     verified: "PMDC Verified",
     photo: "img/dr-saad.jpg",
     treats: ["Hernia", "Appendicitis", "Piles", "Anal Fissure / Fistula", "Pilonidal Cyst", "Varicose Veins", "Breast Lumps"],
@@ -246,255 +405,391 @@ const DOCTORS = [
     ],
   },
 ];
+
+// Icons (stroke SVG paths)
+const ICONS = {
+  pulse:'<path d="M3 12h4l2-6 4 12 2-6h6"/>',
+  heart:'<path d="M12 21s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.1-8 11-8 11z"/><path d="M6 12h3l1.5-2.5 2.5 5 1.5-2.5H18"/>',
+  steth:'<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="11" r="2"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>',
+  scalpel:'<path d="M4 20 18 6l2 2L8 20z"/><path d="M14 10l3 3"/>',
+  scan:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 12a4 4 0 0 1 8 0"/>',
+  ecg:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M6 13h3l1.5-3 3 6 1.5-3H18"/>',
+  lab:'<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/>',
+  pill:'<rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="m8.5 8.5 7 7"/>',
+  phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
+  cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  pin:'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  check:'<path d="M20 6 9 17l-5-5"/>',
+  chev:'<path d="m6 9 6 6 6-6"/>',
+  menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+  x:'<path d="M18 6 6 18M6 6l12 12"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  up:'<path d="m18 15-6-6-6 6"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+  msg:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+};
+const ic = (n, cls='i') => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+
+const SERVICES = [
+  { id:"emergency", icon:"pulse", title:"24/7 Emergency", text:"Immediate care for accidents, injuries and acute illness, any time of day or night.", em:true, tag:"Always open" },
+  { id:"heart", icon:"heart", title:"Heart Care", text:"Diagnosis and treatment of heart disease, chest pain and high blood pressure by our heart specialist." },
+  { id:"medicine", icon:"steth", title:"General Medicine", text:"Care for fever, infections, diabetes and everyday illnesses for adults and families." },
+  { id:"surgery", icon:"scalpel", title:"General Surgery", text:"Hernia, appendix, piles, fistula, cysts and other general surgical procedures." },
+  { id:"opd", icon:"user", title:"OPD Consultations", text:"Appointment-based consultations with qualified, PMDC-registered doctors." },
+  { id:"ultrasound", icon:"scan", title:"Ultrasound", text:"On-site ultrasound scanning for quick, accurate diagnosis." },
+  { id:"ecg", icon:"ecg", title:"ECG", text:"Heart rhythm testing for chest pain, palpitations and routine cardiac screening." },
+  { id:"lab", icon:"lab", title:"Laboratory", text:"Blood, urine and routine pathology tests with timely reports." },
+  { id:"pharmacy", icon:"pill", title:"Pharmacy", text:"In-house pharmacy so you can collect prescribed medicines before you leave." },
+];
 </script>
 
-<div class="topbar">
-  <div class="container">
-    <span>📍 Faisal Town, Khanewal Road, Mian Channu</span>
-    <span class="emg"><span class="pulse"></span>Emergency <b>24/7</b> · <a class="js-phone-link"><span class="js-phone"></span></a></span>
+<div class="strip">
+  <div class="wrap">
+    
   </div>
 </div>
 
-<header>
-  <div class="container">
-    <nav>
-      <a href="#home" class="logo">
-        <div class="logo-mark"><img src="img/logo-mark.png" alt="Yasin Mumtaz Hospital logo"></div>
-        <div>Yasin Mumtaz Hospital<small>Mian Channu</small></div>
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#doctors">Doctors</a></li>
-        <li><a href="#conditions">Treatments</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <a href="#appointment" class="btn btn-primary">Book Appointment</a>
-      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('navLinks').classList.toggle('open')">
-        <svg width="28" height="28" fill="none" stroke="#0b2545" stroke-width="2.2" stroke-linecap="round"><path d="M4 8h20M4 14h20M4 20h20"/></svg>
-      </button>
-    </nav>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#home" class="brand" aria-label="Yasin Mumtaz Hospital home">
+      <img src="img/logo-mark.png" alt="">
+      <span><b>Yasin Mumtaz Hospital</b><small>Mian Channu</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="has-dd"><button aria-expanded="false" aria-haspopup="true">Services <span class="chev-w"></span></button><div class="dd wide" id="ddServices"></div></li>
+      <li class="has-dd"><button aria-expanded="false" aria-haspopup="true">Doctors <span class="chev-w"></span></button><div class="dd" id="ddDoctors"></div></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="call-pill js-tel"><span class="ic" data-ic="phone"></span><span><small>Emergency 24/7</small><b class="js-phone"></b></span></a>
+      <a href="#appointment" class="btn btn-red">Book Appointment</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"></button>
   </div>
 </header>
 
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-top">
+    <a href="#home" class="brand" data-close><img src="img/logo-mark.png" alt=""><span><b>Yasin Mumtaz</b><small>Hospital · Mian Channu</small></span></a>
+    <button id="closeNav" aria-label="Close menu"></button>
+  </div>
+  <nav>
+    <a href="#home" data-close>Home</a>
+    <a href="#about" data-close>About</a>
+    <div class="acc"><button>Services <span class="chev-w"></span></button><div class="panel"><div id="accServices"></div></div></div>
+    <div class="acc"><button>Doctors <span class="chev-w"></span></button><div class="panel"><div id="accDoctors"></div></div></div>
+    <a href="#faq" data-close>FAQ</a>
+    <a href="#contact" data-close>Contact</a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn-red js-tel"><span data-ic="phone"></span> Call <span class="js-phone"></span></a>
+    <a href="#appointment" class="btn btn-dark" data-close>Book Appointment</a>
+  </div>
+</aside>
+
+<main>
 <section class="hero" id="home">
-  <div class="container">
+  <div class="wrap">
     <div>
-      <span class="tag">Trusted Care in Mian Channu</span>
-      <h1>Caring for your family, <span>every hour</span> of every day.</h1>
-      <p>Yasin Mumtaz Hospital offers round-the-clock emergency care, specialist OPD consultations and general surgery, backed by in-house ultrasound, ECG, laboratory and pharmacy.</p>
-      <div class="hero-cta">
-        <a href="#appointment" class="btn btn-primary">Book Appointment →</a>
-        <a class="btn btn-outline js-phone-link">📞 Call Emergency</a>
+      <div class="badge"><span>24/7</span> Emergency open day &amp; night</div>
+      <h1>Expert care for your family, <em>close to home.</em></h1>
+      <p class="ur" lang="ur"><span>یٰسین ممتاز ہسپتال</span><span class="sep"> — </span><span>آپ کی صحت، ہماری ذمہ داری</span></p>
+      <p class="sub">Heart care, general medicine and surgery under one roof in Mian Channu, with ultrasound, ECG, laboratory and pharmacy on site.</p>
+      <div class="ctas">
+        <a href="#appointment" class="btn btn-red">Book Appointment <span data-ic="arrow"></span></a>
+        <a class="btn btn-glass js-tel"><span data-ic="phone"></span> <span class="js-phone"></span></a>
+      </div>
+      <div class="trust">
+        <div><b>24/7</b><small>Emergency care</small></div>
+        <div><b>25+ yrs</b><small>Medical leadership</small></div>
+        <div><b>9</b><small>Services on site</small></div>
       </div>
     </div>
-    <div class="hero-card">
-      <h3>At a glance</h3>
-      <ul>
-        <li><div class="ic">🚑</div><div><b>24/7 Emergency</b>Always open for urgent care</div></li>
-        <li><div class="ic">🩺</div><div><b>OPD Consultations</b>Qualified, PMDC-verified doctors</div></li>
-        <li><div class="ic">🔬</div><div><b>Diagnostics on site</b>Ultrasound · ECG · Laboratory</div></li>
-        <li><div class="ic">💊</div><div><b>In-house Pharmacy</b>Medicines under one roof</div></li>
-      </ul>
+    <div class="hero-art" aria-hidden="true">
+      <div class="panel"><div class="mark"><img src="img/logo-mark.png" alt=""></div></div>
+      <div class="float-card fc1"><img src="img/dr-iqbal.jpg" alt=""><div><b>Dr. Iqbal Chaudhry</b><small>Medical Director · Heart Specialist</small></div></div>
+      <div class="float-card fc2"><img src="img/dr-saad.jpg" alt=""><div><b>Dr. Saad Iqbal</b><small>FCPS General Surgeon</small></div></div>
+      <div class="float-card fc3"><div class="ic" style="background:#fbe7ea;color:var(--red)" data-ic="pulse"></div><div><b>Emergency</b><small>Open 24 hours</small></div></div>
     </div>
   </div>
 </section>
 
-<section class="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat"><b>24/7</b><span>Emergency Service</span></div>
-      <div class="stat"><b>4.8★</b><span>Patient Rating</span></div>
-      <div class="stat"><b>25+</b><span>Years of Experience</span></div>
-      <div class="stat"><b>7 Days</b><span>OPD Open</span></div>
+<section class="quick">
+  <div class="wrap">
+    <div class="grid">
+      <a class="em js-tel"><span class="ic" data-ic="phone"></span><span><b>Emergency Call</b><small class="js-phone"></small></span></a>
+      <a href="#appointment"><span class="ic" data-ic="cal"></span><span><b>Book Appointment</b><small>On WhatsApp in a minute</small></span></a>
+      <a href="#doctors"><span class="ic" data-ic="search"></span><span><b>Find a Doctor</b><small>Specialists &amp; OPD timings</small></span></a>
+      <a href="#contact"><span class="ic" data-ic="pin"></span><span><b>Get Directions</b><small>Khanewal Road, Mian Channu</small></span></a>
     </div>
   </div>
 </section>
 
-<section class="section about" id="about">
-  <div class="container about-grid">
-    <div class="about-visual reveal">
-      <img class="about-logo" src="img/logo-full.png" alt="Yasin Mumtaz Hospital logo">
-      <div class="about-badge"><div style="font-size:1.6rem">📍</div><div><b>Yasin Mumtaz Hospital</b><small>Khanewal Road, Mian Channu</small></div></div>
+<section class="sec about" id="about">
+  <div class="wrap grid">
+    <div class="about-art rv">
+      <div class="logo-box"><img src="img/logo-full.png" alt="Yasin Mumtaz Hospital logo"></div>
+      <div class="md-card"><img src="img/dr-iqbal.jpg" alt="Dr. Muhammad Iqbal Chaudhry"><div><small>MEDICAL DIRECTOR</small><b>Dr. Muhammad Iqbal Chaudhry</b><span>25+ years of experience</span></div></div>
     </div>
-    <div class="reveal">
-      <span class="tag">About Us</span>
-      <h2>Quality healthcare, close to home</h2>
-      <p>Yasin Mumtaz Hospital (YMH) is a leading hospital in Mian Channu, serving patients from the city and surrounding villages of Khanewal district. We bring emergency care, specialist consultations and essential diagnostics together in one place, so families don't have to travel to Multan or Lahore for everyday medical needs.</p>
-      <p>The hospital is led by its Medical Director, <b>Dr. Muhammad Iqbal Chaudhry</b>, a general physician and heart specialist with over 25 years of experience. Under his leadership, our team of qualified doctors and trained staff are committed to safe, compassionate and affordable treatment for every patient.</p>
-      <ul class="checks">
-        <li>Qualified doctors</li>
-        <li>24/7 emergency</li>
-        <li>Affordable fees</li>
-        <li>Modern diagnostics</li>
-      </ul>
-      <a href="#services" class="btn btn-primary">Explore Services</a>
+    <div class="rv">
+      <div class="eyebrow">About the hospital</div>
+      <h2>Quality healthcare for Mian Channu and nearby villages</h2>
+      <p style="margin-top:1.2rem">Yasin Mumtaz Hospital brings emergency care, specialist consultations and essential diagnostics together in one place, so families don't have to travel to Multan or Lahore for everyday medical needs.</p>
+      <p>The hospital is led by its Medical Director, <b>Dr. Muhammad Iqbal Chaudhry</b>, a general physician and heart specialist with over 25 years of experience. Our team of qualified doctors and trained staff are committed to safe, compassionate and affordable treatment for every patient.</p>
+      <ul class="ticks" id="ticks"></ul>
+      <a href="#services" class="btn btn-dark">Explore our services <span data-ic="arrow"></span></a>
     </div>
   </div>
 </section>
 
-<section class="section services" id="services">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Our Services</span>
-      <h2>Everything you need, under one roof</h2>
-      <p>From emergencies to routine check-ups and surgery, our departments work together for faster, better care.</p>
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">Our services</div><h2>Everything you need, under one roof</h2></div>
+      <p class="lead">From emergencies to check-ups, tests and surgery, our departments work together for faster, better care.</p>
     </div>
-    <div class="svc-grid">
-      <div class="svc emg reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 14h5l2-5 4 10 2-5h9"/></svg></div><h3>24/7 Emergency</h3><p>Immediate treatment for accidents, injuries and acute illness, any time of day or night.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 24s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z"/></svg></div><h3>Heart Care</h3><p>Diagnosis and treatment of heart disease, chest pain and high blood pressure by our heart specialist.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="9" r="5"/><path d="M5 25c0-5 4-8 9-8s9 3 9 8"/></svg></div><h3>General Medicine</h3><p>Care for fever, infections, diabetes and everyday illnesses for adults and families.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 3v6a5 5 0 0 0 10 0V3M13 14v3a5 5 0 0 0 10 0v-2"/><circle cx="23" cy="13" r="2"/></svg></div><h3>OPD Consultations</h3><p>Walk-in and appointment-based consultations with qualified, experienced doctors.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 22 22 6M9 6l13 13M4 24l3-3"/></svg></div><h3>General Surgery</h3><p>Hernia, appendix, piles, fistula, cysts and other general surgical procedures.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="5" width="20" height="14" rx="2"/><path d="M10 24h8M14 19v5M9 13a5 5 0 0 1 10 0"/></svg></div><h3>Ultrasound</h3><p>On-site ultrasound scanning for quick, accurate diagnosis.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 24s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z"/><path d="M7 13h4l1.5-3 3 6 1.5-3h4"/></svg></div><h3>ECG</h3><p>Heart rhythm testing for chest pain, palpitations and routine cardiac screening.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 3h8M11 3v8L5 22a2 2 0 0 0 2 3h14a2 2 0 0 0 2-3l-6-11V3"/><path d="M8 17h12"/></svg></div><h3>Laboratory</h3><p>Blood, urine and routine pathology tests with timely reports.</p></div>
-      <div class="svc reveal"><div class="ic"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="10" width="20" height="9" rx="4.5" transform="rotate(-45 14 14)"/><path d="M10.5 10.5l7 7"/></svg></div><h3>Pharmacy</h3><p>In-house pharmacy so you can collect prescribed medicines before you leave.</p></div>
-    </div>
+    <div class="svc-grid" id="svcGrid"></div>
   </div>
 </section>
 
-<section class="section" id="doctors">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Our Doctors</span>
+<section class="sec" id="doctors">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <div class="eyebrow">Our doctors</div>
       <h2>Meet our specialists</h2>
-      <p>Experienced, PMDC-verified doctors dedicated to your health and recovery.</p>
+      <p class="lead" style="margin-top:.8rem">Experienced, PMDC-registered doctors dedicated to your health and recovery.</p>
     </div>
     <div class="doc-grid" id="docGrid"></div>
-    <p class="doc-note">More specialists visit regularly. Call the hospital for today's OPD schedule.</p>
   </div>
 </section>
 
-<section class="section cond" id="conditions">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Treatments</span>
-      <h2>Conditions we treat</h2>
-      <p>Common conditions diagnosed and treated by our medical, heart and surgical teams.</p>
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <div class="eyebrow">Your visit</div>
+      <h2>Simple, from booking to recovery</h2>
     </div>
-    <div class="cond-grid">
-      <div class="cond-item reveal">Heart Disease</div>
-      <div class="cond-item reveal">Chest Pain</div>
-      <div class="cond-item reveal">High Blood Pressure</div>
-      <div class="cond-item reveal">Diabetes</div>
-      <div class="cond-item reveal">Hernia</div>
-      <div class="cond-item reveal">Appendicitis</div>
-      <div class="cond-item reveal">Piles (Hemorrhoids)</div>
-      <div class="cond-item reveal">Anal Fissure &amp; Fistula</div>
-      <div class="cond-item reveal">Pilonidal Cyst</div>
-      <div class="cond-item reveal">Varicose Veins</div>
-      <div class="cond-item reveal">Intestinal Obstruction</div>
-      <div class="cond-item reveal">Breast Lumps</div>
-      <div class="cond-item reveal">Testicular Pain</div>
-      <div class="cond-item reveal">Injuries &amp; Wounds</div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="sec cond" id="conditions">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">Treatments</div><h2>Conditions we treat</h2></div>
+      <p class="lead">Common conditions diagnosed and treated by our medical, heart and surgical teams.</p>
+    </div>
+    <div class="cond-cols">
+      <div class="cond-col rv"><h3><span data-ic="heart"></span>Medicine &amp; Heart</h3><ul id="condMed"></ul></div>
+      <div class="cond-col rv"><h3><span data-ic="scalpel"></span>General Surgery</h3><ul id="condSurg"></ul></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="contact">
-  <div class="container contact-grid">
-    <div class="form-card reveal" id="appointment">
-      <span class="tag">Appointment</span>
+<section class="sec faq" id="faq">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="eyebrow">FAQ</div>
+      <h2>Questions patients often ask</h2>
+      <p class="lead" style="margin:1rem 0 1.6rem">Can't find your answer? Call or message us on WhatsApp and our staff will help.</p>
+      <a class="btn btn-dark js-wa" target="_blank" rel="noopener"><span data-ic="msg"></span> Ask on WhatsApp</a>
+    </div>
+    <div class="rv" id="faqList"></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap grid">
+    <div class="form-card rv" id="appointment">
+      <div class="eyebrow">Appointment</div>
       <h3>Book your visit</h3>
       <p>Fill in your details and send them to us on WhatsApp. We'll confirm your time.</p>
       <form id="apptForm">
         <div class="row2">
-          <div class="field"><label for="n">Full name</label><input id="n" required placeholder="Your name"></div>
-          <div class="field"><label for="p">Phone</label><input id="p" type="tel" required placeholder="03xx-xxxxxxx"></div>
+          <div class="field"><label for="fName">Full name</label><input id="fName" required placeholder="Your name" autocomplete="name"></div>
+          <div class="field"><label for="fPhone">Phone</label><input id="fPhone" type="tel" required placeholder="03xx-xxxxxxx" autocomplete="tel"></div>
         </div>
         <div class="row2">
-          <div class="field"><label for="d">Doctor / Department</label><select id="d"></select></div>
-          <div class="field"><label for="dt">Preferred date</label><input id="dt" type="date" required></div>
+          <div class="field"><label for="fDoc">Doctor / Department</label><select id="fDoc"></select></div>
+          <div class="field"><label for="fDate">Preferred date</label><input id="fDate" type="date" required></div>
         </div>
-        <div class="field"><label for="m">Reason for visit</label><textarea id="m" rows="3" placeholder="Briefly describe your problem"></textarea></div>
-        <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
+        <div class="field"><label for="fMsg">Reason for visit</label><textarea id="fMsg" rows="3" placeholder="Briefly describe your problem"></textarea></div>
+        <button class="btn btn-red" type="submit"><span data-ic="msg"></span> Send on WhatsApp</button>
+        <p class="form-note">For a medical emergency, call <a class="js-tel"><b class="js-phone"></b></a> or come straight to the hospital.</p>
       </form>
     </div>
-    <div class="reveal">
-      <span class="tag">Contact</span>
-      <h2>Visit or call us</h2>
-      <div class="info-list">
-        <div class="info red"><div class="ic">🚑</div><div><b>Emergency (24/7)</b><span><a class="js-phone-link"><span class="js-phone"></span></a></span></div></div>
-        <div class="info"><div class="ic">📍</div><div><b>Address</b><span class="js-address"></span></div></div>
-        <div class="info"><div class="ic">🕑</div><div><b>OPD Timings</b><span>Mon – Sat: 2:00 PM – 8:00 PM<br>Sunday: 11:00 AM – 8:00 PM</span></div></div>
-      </div>
-      <div class="map">
-        <iframe loading="lazy" title="Map to Yasin Mumtaz Hospital" src="https://maps.google.com/maps?q=Yasin%20Mumtaz%20Hospital%20Mian%20Channu&z=15&output=embed"></iframe>
-      </div>
+    <div class="info-col rv">
+      <div class="info em"><span class="ic" data-ic="phone"></span><div><b>Emergency (24/7)</b><a class="js-tel js-phone"></a></div></div>
+      <div class="info"><span class="ic" data-ic="pin"></span><div><b>Address</b><span class="js-address"></span></div></div>
+      <div class="info"><span class="ic" data-ic="clock"></span><div style="flex:1"><b>OPD Timings</b><div class="hours"><div><span>Mon – Sat</span><b>2:00 PM – 8:00 PM</b></div><div><span>Sunday</span><b>11:00 AM – 8:00 PM</b></div><div><span>Emergency</span><b>24 hours</b></div></div></div></div>
+      <div class="map"><iframe loading="lazy" title="Map to Yasin Mumtaz Hospital" src="https://maps.google.com/maps?q=Yasin%20Mumtaz%20Hospital%20Mian%20Channu&z=15&output=embed"></iframe></div>
     </div>
   </div>
 </section>
+</main>
 
-<footer>
-  <div class="container">
-    <div class="foot-grid">
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
       <div>
-        <div class="logo"><div class="logo-mark"><img src="img/logo-mark.png" alt="Yasin Mumtaz Hospital logo"></div><div>Yasin Mumtaz Hospital<small>Mian Channu</small></div></div>
-        <p>Emergency, OPD and surgical care for Mian Channu and surrounding areas, with ultrasound, ECG, laboratory and pharmacy on site.</p>
+        <div class="brand-f"><div class="mk"><img src="img/logo-mark.png" alt=""></div><div><b>Yasin Mumtaz Hospital</b><span class="ur" lang="ur">یٰسین ممتاز ہسپتال</span></div></div>
+        <p>Emergency, heart care, medicine and surgery for Mian Channu and surrounding areas, with ultrasound, ECG, laboratory and pharmacy on site.</p>
       </div>
-      <div><h4>Quick Links</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#appointment">Appointment</a></li></ul></div>
-      <div><h4>Services</h4><ul><li>Emergency</li><li>Heart Care</li><li>General Surgery</li><li>Ultrasound &amp; ECG</li><li>Laboratory</li></ul></div>
-      <div><h4>Contact</h4><ul><li><a class="js-phone-link"><span class="js-phone"></span></a></li><li>Khanewal Road, Mian Channu</li><li><a href="https://www.facebook.com/yasinmumtazhospital/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h4>Quick links</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#faq">FAQ</a></li><li><a href="#appointment">Book appointment</a></li></ul></div>
+      <div><h4>Services</h4><ul id="ftrServices"></ul></div>
+      <div><h4>Contact</h4><ul><li class="js-address"></li><li><a href="https://www.facebook.com/yasinmumtazhospital/" target="_blank" rel="noopener">Facebook</a></li></ul>
+        <div class="em-box"><small>EMERGENCY 24/7</small><a class="js-tel js-phone"></a></div></div>
     </div>
-    <div class="foot-bottom"><span>© <span id="yr"></span> Yasin Mumtaz Hospital, Mian Channu. All rights reserved.</span><span>In a medical emergency, call immediately or come straight to the hospital.</span></div>
+    <div class="bottom"><span>© <span id="yr"></span> Yasin Mumtaz Hospital, Mian Channu. All rights reserved.</span><span>Faisal Town, Khanewal Road, Mian Channu</span></div>
   </div>
 </footer>
 
-<div class="float">
-  <a class="wa" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.2 1.3z"/></svg></a>
-  <a class="call js-phone-link" aria-label="Call"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18v3a2 2 0 0 1-2.2 2A20 20 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.8a16 16 0 0 0 6.2 6.2l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<div class="fab">
+  <button class="top" id="toTop" aria-label="Back to top"></button>
+  <a class="wa js-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.2 1.3z"/></svg></a>
+  <a class="call js-tel" aria-label="Call"></a>
 </div>
 
 <script>
-// Fill contact info
-document.querySelectorAll('.js-phone').forEach(e => e.textContent = HOSPITAL.phone);
-document.querySelectorAll('.js-phone-link').forEach(e => e.href = 'tel:' + HOSPITAL.phoneIntl);
-document.querySelectorAll('.js-address').forEach(e => e.textContent = HOSPITAL.address);
-document.getElementById('waFloat').href = 'https://wa.me/' + HOSPITAL.whatsapp;
-document.getElementById('yr').textContent = new Date().getFullYear();
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-// Render doctors
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.getElementById('docGrid').innerHTML = DOCTORS.map(d => `
-  <article class="doc reveal">
+// Top strip
+$('.strip .wrap').innerHTML = `
+  <span class="hide-sm">${ic('pin')} ${esc(HOSPITAL.address)}</span>
+  <span class="hide-sm">${ic('clock')} OPD: Mon–Sat 2–8 PM · Sun 11 AM–8 PM</span>
+  <a class="hot js-tel"><span class="dot"></span> Emergency <b>24/7</b> · <span class="js-phone"></span></a>`;
+
+// Icons placeholders
+$$('[data-ic]').forEach(e => e.insertAdjacentHTML('afterbegin', ic(e.dataset.ic)));
+$$('.chev-w').forEach(e => e.outerHTML = ic('chev', 'i chev'));
+$('#burger').innerHTML = ic('menu'); $('#closeNav').innerHTML = ic('x');
+$('#toTop').innerHTML = ic('up'); $('.fab .call').innerHTML = ic('phone');
+
+// Services
+$('#svcGrid').innerHTML = SERVICES.map(s => `
+  <article class="svc rv${s.em ? ' em' : ''}" id="svc-${s.id}">
+    ${s.tag ? `<span class="tag">${esc(s.tag)}</span>` : ''}
+    <div class="ic">${ic(s.icon)}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>
+  </article>`).join('');
+$('#ddServices').innerHTML = SERVICES.map(s => `<a href="#svc-${s.id}"><span class="ic${s.em ? ' red' : ''}">${ic(s.icon)}</span><span><b>${esc(s.title)}</b></span></a>`).join('');
+$('#accServices').innerHTML = SERVICES.map(s => `<a href="#svc-${s.id}" data-close>${esc(s.title)}</a>`).join('');
+$('#ftrServices').innerHTML = SERVICES.slice(0, 5).map(s => `<li><a href="#svc-${s.id}">${esc(s.title)}</a></li>`).join('');
+
+// Doctors
+const avatar = d => d.photo ? `<img src="${esc(d.photo)}" alt="${esc(d.name)}" loading="lazy">` : `<span>${esc(d.initials)}</span>`;
+$('#docGrid').innerHTML = DOCTORS.map(d => `
+  <article class="doc rv" id="${esc(d.id)}">
     <div class="doc-top">
-      <div class="avatar">${d.photo ? `<img src="${esc(d.photo)}" alt="${esc(d.name)}">` : esc(d.initials)}</div>
-      <div>
-        <h3>${esc(d.name)}</h3>
-        <div class="spec">${esc(d.specialty)}</div>
-        <div class="badges">${d.role ? `<span class="role">${esc(d.role)}</span>` : ''}${d.verified ? `<span class="verified">✔ ${esc(d.verified)}</span>` : ''}</div>
-      </div>
+      ${d.role ? `<span class="role">${esc(d.role)}</span>` : ''}
+      <div class="avatar">${avatar(d)}</div>
+      <h3>${esc(d.name)}</h3>
+      <div class="spec">${esc(d.specialty)}</div>
+      ${d.verified ? `<span class="ver">${ic('check')} ${esc(d.verified)}</span>` : ''}
     </div>
     <div class="doc-body">
-      <div class="doc-meta">
+      <div class="doc-stats">
         <div><b>${esc(d.experience)}</b><small>Experience</small></div>
         <div><b>${esc(d.fee)}</b><small>Fee</small></div>
-        <div><b>${esc(d.rating)}</b><small>${esc(d.ratingLabel || "Rating")}</small></div>
+        <div><b>${esc(d.stat3[0])}</b><small>${esc(d.stat3[1])}</small></div>
       </div>
       <p class="quals"><b>Qualifications:</b> ${esc(d.quals)}</p>
       <div class="chips">${d.treats.map(t => `<span>${esc(t)}</span>`).join('')}</div>
-      <div class="sched">${d.schedule.map(([a,b]) => `<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join('')}</div>
-      <a href="#appointment" class="btn btn-primary" onclick="document.getElementById('d').value='${esc(d.name)}'">Book with ${esc(d.name.split(' ').slice(0,3).join(' '))}</a>
+      <div class="sched">${d.schedule.map(([a, b]) => `<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join('')}</div>
+      <a href="#appointment" class="btn btn-dark" data-doc="${esc(d.name)}">${ic('cal')} Book with ${esc(d.short)}</a>
     </div>
   </article>`).join('');
+$('#ddDoctors').innerHTML = DOCTORS.map(d => `<a href="#${esc(d.id)}">${d.photo ? `<img class="ph" src="${esc(d.photo)}" alt="">` : ''}<span><b>${esc(d.name)}</b><small>${esc(d.role ? d.role + ' · ' : '')}${esc(d.specialty)}</small></span></a>`).join('');
+$('#accDoctors').innerHTML = DOCTORS.map(d => `<a href="#${esc(d.id)}" data-close>${esc(d.name)}</a>`).join('');
 
-// Appointment select + WhatsApp submit
-const sel = document.getElementById('d');
+// About ticks
+$('#ticks').innerHTML = ['Qualified doctors', '24/7 emergency', 'Affordable fees', 'Diagnostics on site'].map(t => `<li><span>${ic('check')}</span>${t}</li>`).join('');
+
+// Steps
+$('#steps').innerHTML = [
+  ['cal', 'Book or walk in', 'Send your details on WhatsApp, or come to the hospital during OPD hours.'],
+  ['steth', 'Meet the doctor', 'A qualified doctor examines you and explains your condition clearly.'],
+  ['lab', 'Tests on site', 'Ultrasound, ECG and lab tests are done here, so results come quickly.'],
+  ['pill', 'Treatment & medicine', 'Start treatment and collect medicines from our in-house pharmacy.'],
+].map(([i, t, p]) => `<div class="step rv"><div class="ic">${ic(i)}</div><h3>${t}</h3><p>${p}</p></div>`).join('');
+
+// Conditions
+const li = a => a.map(x => `<li>${x}</li>`).join('');
+$('#condMed').innerHTML = li(['Heart Disease', 'Chest Pain', 'High Blood Pressure', 'Diabetes', 'Fever &amp; Infections', 'Palpitations']);
+$('#condSurg').innerHTML = li(['Hernia', 'Appendicitis', 'Piles (Hemorrhoids)', 'Anal Fissure &amp; Fistula', 'Pilonidal Cyst', 'Varicose Veins', 'Intestinal Obstruction', 'Breast Lumps']);
+
+// FAQ
+$('#faqList').innerHTML = [
+  ['Is the emergency department open 24/7?', 'Yes. Our emergency department is open 24 hours a day, 7 days a week. Call ' + esc(HOSPITAL.phone) + ' or come straight to the hospital.'],
+  ['How do I book an appointment?', 'Use the booking form on this page to send your details on WhatsApp, or call us. Our staff will confirm your time.'],
+  ['What is the consultation fee?', 'Consultation with our specialists is Rs. 1,000. Fees for tests and procedures depend on the treatment needed.'],
+  ['Are tests available at the hospital?', 'Yes. Ultrasound, ECG and laboratory tests are available on site, along with an in-house pharmacy.'],
+  ['Where is the hospital located?', esc(HOSPITAL.address) + '. Use the map below for directions.'],
+].map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${q}<span class="pm">${ic('plus')}</span></summary><p>${a}</p></details>`).join('');
+
+// Contact info
+$$('.js-phone').forEach(e => e.textContent = HOSPITAL.phone);
+$$('.js-tel').forEach(e => e.href = 'tel:' + HOSPITAL.phoneIntl);
+$$('.js-wa').forEach(e => e.href = 'https://wa.me/' + HOSPITAL.whatsapp);
+$$('.js-address').forEach(e => e.textContent = HOSPITAL.address);
+$('#yr').textContent = new Date().getFullYear();
+
+// Booking form
+const sel = $('#fDoc');
 sel.innerHTML = DOCTORS.map(d => `<option>${esc(d.name)}</option>`).join('') +
-  ['General OPD','Emergency','Ultrasound','ECG','Laboratory'].map(x => `<option>${x}</option>`).join('');
-document.getElementById('dt').min = new Date().toISOString().split('T')[0];
-document.getElementById('apptForm').addEventListener('submit', e => {
+  ['General OPD', 'Emergency', 'Ultrasound', 'ECG', 'Laboratory'].map(x => `<option>${x}</option>`).join('');
+const t = new Date(); $('#fDate').min = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+$$('[data-doc]').forEach(b => b.addEventListener('click', () => sel.value = b.dataset.doc));
+$('#apptForm').addEventListener('submit', e => {
   e.preventDefault();
-  const v = id => document.getElementById(id).value.trim();
-  const msg = `Assalam o Alaikum, I'd like to book an appointment at Yasin Mumtaz Hospital.\n\nName: ${v('n')}\nPhone: ${v('p')}\nDoctor/Department: ${v('d')}\nDate: ${v('dt')}\nReason: ${v('m') || '-'}`;
+  const v = id => $('#' + id).value.trim();
+  const msg = `Assalam o Alaikum, I'd like to book an appointment at Yasin Mumtaz Hospital.\n\nName: ${v('fName')}\nPhone: ${v('fPhone')}\nDoctor/Department: ${v('fDoc')}\nDate: ${v('fDate')}\nReason: ${v('fMsg') || '-'}`;
   window.open('https://wa.me/' + HOSPITAL.whatsapp + '?text=' + encodeURIComponent(msg), '_blank');
 });
 
-// Scroll reveal
-const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold:.12});
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
+// Desktop dropdowns (click for touch / keyboard; hover via CSS)
+$$('.has-dd > button').forEach(b => b.addEventListener('click', ev => {
+  ev.stopPropagation();
+  const li = b.parentElement, open = !li.classList.contains('open');
+  $$('.has-dd').forEach(x => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
+  if (open) { li.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+}));
+document.addEventListener('click', () => $$('.has-dd').forEach(x => x.classList.remove('open')));
+$$('.dd a').forEach(a => a.addEventListener('click', () => $$('.has-dd').forEach(x => x.classList.remove('open'))));
+
+// Mobile drawer
+const setNav = open => { document.body.classList.toggle('nav-open', open); $('#burger').setAttribute('aria-expanded', open); };
+$('#burger').addEventListener('click', () => setNav(true));
+$('#closeNav').addEventListener('click', () => setNav(false));
+$('#scrim').addEventListener('click', () => setNav(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { setNav(false); $$('.has-dd').forEach(x => x.classList.remove('open')); } });
+$('#drawer').addEventListener('click', e => { if (e.target.closest('[data-close]')) setNav(false); });
+$$('.acc > button').forEach(b => b.addEventListener('click', () => b.parentElement.classList.toggle('open')));
+
+// Header on scroll, back to top, active link
+const hdr = $('#hdr'), top = $('#toTop');
+const onScroll = () => { const y = scrollY; hdr.classList.toggle('scrolled', y > 10); top.classList.toggle('show', y > 700); };
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+top.addEventListener('click', () => scrollTo({ top: 0 }));
+const links = $$('.menu > li > a');
+const spy = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+['home', 'about', 'faq', 'contact'].forEach(id => spy.observe(document.getElementById(id)));
+
+// Reveal on scroll
+const rv = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); rv.unobserve(x.target); } }), { threshold: .12 });
+$$('.rv').forEach(el => rv.observe(el));
+}
 </script>
 </body>
 </html>
