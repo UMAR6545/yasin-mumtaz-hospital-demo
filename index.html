@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yasin Mumtaz Hospital website concept (demo)</title>
-<meta name="claude:search" content="A concept demo of a one-page hospital website for a hospital in Mian Channu, Pakistan. Visitors scroll through services, a doctor profile, treated conditions, a sample booking form and contact details. Navy and teal modern medical design. Not an official site; contact details are placeholders.">
+<title>Yasin Mumtaz Hospital | Mian Channu</title>
 <meta name="description" content="Yasin Mumtaz Hospital, Faisal Town, Khanewal Road, Mian Channu. 24/7 emergency, OPD, general surgery, ultrasound, ECG, laboratory and pharmacy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -33,9 +32,6 @@ h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:.8rem}
 .section-head{text-align:center;max-width:640px;margin:0 auto 50px}
 .section-head p{color:var(--muted)}
 
-.demo-bar{background:#fff4d6;color:#5a4300;text-align:center;font-size:.88rem;padding:.55rem 4%;border-bottom:1px solid #f0d78a}
-.demo-bar b{color:#3d2e00}
-.demo-msg{display:none;margin-top:.8rem;background:#fff4d6;color:#5a4300;border-radius:12px;padding:.8rem 1rem;font-size:.9rem}
 /* Top bar */
 .topbar{background:var(--navy);color:#cfe0f5;font-size:.85rem}
 .topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
@@ -157,7 +153,6 @@ nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .info b{color:var(--navy);display:block}
 .info span{color:var(--muted);font-size:.93rem}
 .map{border-radius:20px;overflow:hidden;border:1px solid var(--line);height:260px}
-.maplink{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;background:var(--mint);color:var(--navy);height:180px}.maplink span{font-size:2rem}.maplink small{color:var(--muted)}.maplink:hover{border-color:var(--teal)}
 .map iframe{width:100%;height:100%;border:0}
 
 /* Footer */
@@ -206,11 +201,10 @@ footer .logo small{color:#a9bbd3}
      ============================================================ -->
 <script>
 const HOSPITAL = {
-  // ⚠️ Confirm these numbers with the hospital before going live.
-  // They come from online directory listings, which disagree with each other.
-  phone: "03XX-XXXXXXX",
-  phoneIntl: "",
-  whatsapp: "",
+  // Hospital phone and WhatsApp number (confirmed by the hospital).
+  phone: "0300-4546842",
+  phoneIntl: "+923004546842",
+  whatsapp: "923004546842",
   address: "Faisal Town, Khanewal Road, Mian Channu, Punjab 58000",
 };
 
@@ -254,7 +248,6 @@ const DOCTORS = [
 ];
 </script>
 
-<div class="demo-bar"><b>Website concept demo</b>, not the official website of Yasin Mumtaz Hospital. Phone numbers and booking are placeholders.</div>
 <div class="topbar">
   <div class="container">
     <span>📍 Faisal Town, Khanewal Road, Mian Channu</span>
@@ -416,7 +409,6 @@ const DOCTORS = [
         </div>
         <div class="field"><label for="m">Reason for visit</label><textarea id="m" rows="3" placeholder="Briefly describe your problem"></textarea></div>
         <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
-        <div class="demo-msg" id="demoMsg" role="status">Demo only: on the live website this sends the booking request to the hospital on WhatsApp. Nothing was sent.</div>
       </form>
     </div>
     <div class="reveal">
@@ -427,9 +419,9 @@ const DOCTORS = [
         <div class="info"><div class="ic">📍</div><div><b>Address</b><span class="js-address"></span></div></div>
         <div class="info"><div class="ic">🕑</div><div><b>OPD Timings</b><span>Mon – Sat: 2:00 PM – 8:00 PM<br>Sunday: 11:00 AM – 8:00 PM</span></div></div>
       </div>
-      <a class="map maplink" href="https://www.google.com/maps/search/?api=1&query=Yasin+Mumtaz+Hospital+Mian+Channu" target="_blank" rel="noopener">
-        <span>📍</span><b>Open location in Google Maps</b><small>Faisal Town, Khanewal Road, Mian Channu</small>
-      </a>
+      <div class="map">
+        <iframe loading="lazy" title="Map to Yasin Mumtaz Hospital" src="https://maps.google.com/maps?q=Yasin%20Mumtaz%20Hospital%20Mian%20Channu&z=15&output=embed"></iframe>
+      </div>
     </div>
   </div>
 </section>
@@ -445,7 +437,7 @@ const DOCTORS = [
       <div><h4>Services</h4><ul><li>Emergency</li><li>Heart Care</li><li>General Surgery</li><li>Ultrasound &amp; ECG</li><li>Laboratory</li></ul></div>
       <div><h4>Contact</h4><ul><li><a class="js-phone-link"><span class="js-phone"></span></a></li><li>Khanewal Road, Mian Channu</li><li><a href="https://www.facebook.com/yasinmumtazhospital/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
-    <div class="foot-bottom"><span>Website concept demo for Yasin Mumtaz Hospital, Mian Channu. Not the official site.</span><span>In a medical emergency, call immediately or come straight to the hospital.</span></div>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Yasin Mumtaz Hospital, Mian Channu. All rights reserved.</span><span>In a medical emergency, call immediately or come straight to the hospital.</span></div>
   </div>
 </footer>
 
@@ -457,9 +449,10 @@ const DOCTORS = [
 <script>
 // Fill contact info
 document.querySelectorAll('.js-phone').forEach(e => e.textContent = HOSPITAL.phone);
-document.querySelectorAll('.js-phone-link').forEach(e => { e.href = '#contact'; e.title = 'Demo: phone number to be confirmed'; });
+document.querySelectorAll('.js-phone-link').forEach(e => e.href = 'tel:' + HOSPITAL.phoneIntl);
 document.querySelectorAll('.js-address').forEach(e => e.textContent = HOSPITAL.address);
-const wf = document.getElementById('waFloat'); wf.href = '#appointment'; wf.removeAttribute('target'); wf.title = 'Demo: WhatsApp number to be confirmed';
+document.getElementById('waFloat').href = 'https://wa.me/' + HOSPITAL.whatsapp;
+document.getElementById('yr').textContent = new Date().getFullYear();
 
 // Render doctors
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -495,7 +488,7 @@ document.getElementById('apptForm').addEventListener('submit', e => {
   e.preventDefault();
   const v = id => document.getElementById(id).value.trim();
   const msg = `Assalam o Alaikum, I'd like to book an appointment at Yasin Mumtaz Hospital.\n\nName: ${v('n')}\nPhone: ${v('p')}\nDoctor/Department: ${v('d')}\nDate: ${v('dt')}\nReason: ${v('m') || '-'}`;
-  void msg; document.getElementById('demoMsg').style.display = 'block'; e.target.reset();
+  window.open('https://wa.me/' + HOSPITAL.whatsapp + '?text=' + encodeURIComponent(msg), '_blank');
 });
 
 // Scroll reveal
